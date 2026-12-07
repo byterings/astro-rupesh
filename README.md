@@ -1,0 +1,6 @@
+# Astro Rupesh static portfolio
+Open index.html directly or run `python3 -m http.server 8080` from this folder and visit http://localhost:8080. No dependencies or build step.
+
+The site includes all 16 sub-services across five categories, conditional fields, responsive navigation, FAQs, original cropped logo, and draft privacy and terms popups. The form validates locally but does not transmit or persist data; file selection is local only. Do not use real personal data in the preview.
+
+Before launch: obtain approved bio, credentials, experience, photo, WhatsApp, email, verified Instagram URL, testimonials with consent, domain and final legal policies. The testimonials section is hidden until genuine reviews are supplied. Connect a secure backend with server-side validation, consent records, spam protection, private file storage, file type/size validation, retention controls and email notification without sensitive attachments. Change preview wording only after integration. Configure HTTPS, canonical URL and social preview image on final domain. No automatic booking or payment is included. Static hosting: upload folder contents to any static host. Instagram link is inferred from the supplied handle and must be verified.
