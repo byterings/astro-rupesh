@@ -1,5 +1,3 @@
-import { HeroMotion } from './site-controls';
-
 const signs = [
   ['Aries', 'M12 21V10C12 1 3 1 3 8c0 3 2 4 4 3M12 10c0-9 9-9 9-2 0 3-2 4-4 3'],
   ['Taurus', 'M4 3c1 5 4 6 8 6s7-1 8-6M12 9a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z'],
@@ -71,7 +69,6 @@ export function ZodiacWheel() {
           ))}
         </g>
       </svg>
-      <HeroMotion />
     </div>
   );
 }

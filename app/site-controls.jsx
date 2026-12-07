@@ -35,19 +35,6 @@ export function SiteHeader() {
   );
 }
 
-export function HeroMotion() {
-  const [ready, setReady] = useState(false);
-  const [paused, setPaused] = useState(false);
-
-  useEffect(() => setReady(true), []);
-
-  return (
-    <button className="motion-toggle" type="button" hidden={!ready} data-paused={paused} onClick={() => setPaused(current => !current)}>
-      {paused ? 'Resume animation' : 'Pause animation'}
-    </button>
-  );
-}
-
 export function ScrollMotion() {
   useEffect(() => {
     if (!('IntersectionObserver' in window)) return;

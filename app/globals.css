@@ -174,17 +174,16 @@ button { cursor: pointer; }
 
 .hero, .contact, .consultation {
   color: var(--ivory);
-  background-color: var(--dark);
+  background-color: #080c08;
+  background-image:
+    radial-gradient(ellipse at 79% 38%, rgb(82 107 47 / 34%), transparent 53%),
+    radial-gradient(ellipse at 100% 0%, #24391c, transparent 67%),
+    linear-gradient(145deg, #0b120c, #060906 74%);
 }
 
 .hero {
   position: relative;
   isolation: isolate;
-  background: #080c08;
-  background-image:
-    radial-gradient(ellipse at 79% 38%, rgb(82 107 47 / 34%), transparent 53%),
-    radial-gradient(ellipse at 100% 0%, #24391c, transparent 67%),
-    linear-gradient(145deg, #0b120c, #060906 74%);
 }
 
 .hero-constellations {
@@ -276,17 +275,6 @@ button { cursor: pointer; }
 .zodiac-star {
   filter: drop-shadow(0 0 9px rgb(240 200 120 / 35%));
 }
-
-.motion-toggle {
-  padding: 6px 12px;
-  border: 1px solid transparent;
-  border-radius: 5px;
-  background: transparent;
-  color: #e5d6b8;
-  font-size: .76rem;
-}
-
-.motion-toggle:hover { border-color: rgb(232 201 143 / 46%); }
 
 .section { padding-block: clamp(64px, 8.2vw, 112px); }
 
@@ -445,15 +433,10 @@ details p {
 }
 
 .contact {
-  background-image: radial-gradient(ellipse at 50% 0%, #225344, transparent 80%);
   text-align: center;
 }
 
 .contact h2 { margin: 0 auto 22px; }
-
-.consultation {
-  background-image: radial-gradient(ellipse at 0% 20%, #205044, transparent 67%);
-}
 
 .consultation .split { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); }
 .consultation .eyebrow { color: var(--gold); }
@@ -590,16 +573,12 @@ body:has(.legal-dialog[open]) { overflow: hidden; }
 
   .hero-copy { animation: rise-in 800ms var(--ease) both; }
 
-  .celestial:has(.motion-toggle:not([hidden])) .zodiac-rotation {
+  .zodiac-rotation {
     animation: zodiac-turn 32s linear infinite;
   }
 
-  .celestial:has(.motion-toggle:not([hidden])) .zodiac-star {
+  .zodiac-star {
     animation: star-pulse 4s ease-in-out infinite;
-  }
-
-  .celestial:has(.motion-toggle[data-paused="true"]) :is(.zodiac-rotation, .zodiac-star) {
-    animation-play-state: paused;
   }
 
   .reveal-pending:not(:focus-within) { opacity: 0; }
@@ -644,10 +623,6 @@ body:has(.legal-dialog[open]) { overflow: hidden; }
 
     .legal-dialog[open]::backdrop { background-color: transparent; }
   }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .motion-toggle { display: none; }
 }
 
 @keyframes rise-in {
