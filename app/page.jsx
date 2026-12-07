@@ -1,6 +1,7 @@
 import { ConsultationProvider, EnquiryForm, ServiceLink } from './enquiry';
-import { HeroMotion, LegalButton, LegalDialog, ScrollMotion, SiteHeader } from './site-controls';
+import { LegalButton, LegalDialog, ScrollMotion, SiteHeader } from './site-controls';
 import { services } from './services';
+import { Constellations, ZodiacWheel } from './zodiac-wheel';
 
 export default function HomePage() {
   return (
@@ -11,10 +12,11 @@ export default function HomePage() {
 
       <main id="main">
         <section className="hero" id="home">
+          <Constellations />
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="eyebrow">Astrology · Numerology · Vastu</p>
-              <h1>Find clarity.<br />Embrace<br className="hero-break" /> <em>transformation.</em></h1>
+              <h1>Find clarity.<br />Embrace<br /> <em>transformation.</em></h1>
               <p className="hero-description"><strong>Astro Rupesh (Ehaan)</strong><br />Personal consultations rooted in traditional astrology, numerology, Vastu and spiritual reflection.</p>
               <div className="actions">
                 <a className="button button-gold" href="#services">Explore services <span aria-hidden="true">↓</span></a>
@@ -22,56 +24,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="celestial">
-              <svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
-                <defs>
-                  <linearGradient id="orbit-gold" x2="1" y2="1">
-                    <stop stopColor="#8e6941" />
-                    <stop offset=".47" stopColor="#f9dfa3" />
-                    <stop offset="1" stopColor="#a88049" />
-                  </linearGradient>
-                  <radialGradient id="star-gold">
-                    <stop stopColor="#fff5d7" />
-                    <stop offset=".58" stopColor="#ebc888" />
-                    <stop offset="1" stopColor="#a97943" />
-                  </radialGradient>
-                </defs>
-                <g fill="#ead19a">
-                  <circle cx="50" cy="107" r="2" opacity=".7" />
-                  <circle cx="421" cy="86" r="2" opacity=".6" />
-                  <circle cx="448" cy="345" r="2" opacity=".8" />
-                  <circle cx="94" cy="416" r="2" opacity=".65" />
-                  <path d="M98 70v14m-7-7h14M392 403v14m-7-7h14" fill="none" stroke="#ead19a" opacity=".6" />
-                </g>
-                <g fill="none" stroke="#cea96e">
-                  <circle cx="240" cy="240" r="187" opacity=".4" />
-                  <circle cx="240" cy="240" r="163" opacity=".22" />
-                  <circle cx="240" cy="240" r="131" opacity=".32" />
-                  <path d="M52 240h376M240 52v376" opacity=".13" />
-                  <path d="M240 43v20m0 354v20M43 240h20m354 0h20M103 103l14 14m246 246 14 14m0-274-14 14M117 363l-14 14" opacity=".7" />
-                </g>
-                <g className="celestial-orbit">
-                  <circle cx="240" cy="240" r="175" fill="none" stroke="#d7b477" strokeDasharray="1 8" opacity=".65" />
-                  <path d="M240 65A175 175 0 0 1 415 240M240 415A175 175 0 0 1 65 240" fill="none" stroke="url(#orbit-gold)" strokeWidth="1.8" />
-                  <g fill="#f7dfa5">
-                    <circle cx="240" cy="65" r="5" />
-                    <circle cx="240" cy="415" r="3.5" />
-                    <circle cx="415" cy="240" r="2.5" />
-                  </g>
-                </g>
-                <g className="celestial-ellipses" fill="none" stroke="url(#orbit-gold)">
-                  <ellipse cx="240" cy="240" rx="153" ry="63" transform="rotate(45 240 240)" opacity=".8" />
-                  <ellipse cx="240" cy="240" rx="153" ry="63" transform="rotate(-45 240 240)" opacity=".55" />
-                </g>
-                <g className="celestial-star">
-                  <circle cx="240" cy="240" r="61" fill="#123830" stroke="#b48a56" strokeOpacity=".6" />
-                  <circle cx="240" cy="240" r="44" fill="none" stroke="#d7b477" strokeOpacity=".4" />
-                  <path d="M240 162Q251 229 318 240Q251 251 240 318Q229 251 162 240Q229 229 240 162Z" fill="url(#star-gold)" />
-                  <circle cx="240" cy="240" r="6" fill="#fff6dc" />
-                </g>
-              </svg>
-              <HeroMotion />
-            </div>
+            <ZodiacWheel />
           </div>
         </section>
 
